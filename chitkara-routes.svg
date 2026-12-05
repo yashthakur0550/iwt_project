@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="Arial,Helvetica,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Bus routes from 16 cities to Chitkara University</title>
+<defs>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1d2740"/></pattern>
+<radialGradient id="glow" cx="480" cy="350" r="340" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf5" stop-opacity=".28"/><stop offset="1" stop-color="#3d7bf5" stop-opacity="0"/></radialGradient>
+<style>
+.flow{fill:none;stroke:#6aa0ff;stroke-linecap:round;stroke-dasharray:1 13;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+</style>
+</defs>
+<rect width="1000" height="620" fill="#080d1a"/>
+<rect width="1000" height="620" fill="url(#dots)"/>
+<rect width="1000" height="620" fill="url(#glow)"/>
+<text x="40" y="52" fill="#eef1f6" font-size="26" font-weight="bold">Routes to Chitkara University</text>
+<text x="40" y="78" fill="#98a2b3" font-size="14">16 cities, 108 routes, campus arrival by 8:45 AM</text>
+<path id="r0" d="M900 350 Q690 283 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="2.2"/>
+<path class="flow" d="M900 350 Q690 283 480 350" stroke-width="3.4"/>
+<path id="r1" d="M830 420 Q644 441 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="2.6"/>
+<path class="flow" d="M830 420 Q644 441 480 350" stroke-width="3.8"/>
+<path id="r2" d="M590 215 Q513 265 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="3.0"/>
+<path class="flow" d="M590 215 Q513 265 480 350" stroke-width="4.2"/>
+<path id="r3" d="M705 345 Q593 384 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.6"/>
+<path class="flow" d="M705 345 Q593 384 480 350" stroke-width="2.8"/>
+<path id="r4" d="M800 110 Q602 179 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.7"/>
+<path class="flow" d="M800 110 Q602 179 480 350" stroke-width="2.9"/>
+<path id="r5" d="M110 410 Q285 321 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.7"/>
+<path class="flow" d="M110 410 Q285 321 480 350" stroke-width="2.9"/>
+<path id="r6" d="M640 150 Q528 224 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.4"/>
+<path class="flow" d="M640 150 Q528 224 480 350" stroke-width="2.6"/>
+<path id="r7" d="M480 205 Q503 278 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="2.9"/>
+<path class="flow" d="M480 205 Q503 278 480 350" stroke-width="4.1"/>
+<path id="r8" d="M500 95 Q449 219 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.3"/>
+<path class="flow" d="M500 95 Q449 219 480 350" stroke-width="2.5"/>
+<path id="r9" d="M720 190 Q626 308 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="2.9"/>
+<path class="flow" d="M720 190 Q626 308 480 350" stroke-width="4.1"/>
+<path id="r10" d="M300 500 Q414 454 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="3.2"/>
+<path class="flow" d="M300 500 Q414 454 480 350" stroke-width="4.4"/>
+<path id="r11" d="M800 510 Q614 481 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.6"/>
+<path class="flow" d="M800 510 Q614 481 480 350" stroke-width="2.8"/>
+<path id="r12" d="M420 450 Q466 410 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.3"/>
+<path class="flow" d="M420 450 Q466 410 480 350" stroke-width="2.5"/>
+<path id="r13" d="M240 330 Q363 302 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.4"/>
+<path class="flow" d="M240 330 Q363 302 480 350" stroke-width="2.6"/>
+<path id="r14" d="M555 285 Q507 306 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.6"/>
+<path class="flow" d="M555 285 Q507 306 480 350" stroke-width="2.8"/>
+<path id="r15" d="M660 285 Q580 346 480 350" fill="none" stroke="#3d7bf5" stroke-opacity=".28" stroke-width="1.8"/>
+<path class="flow" d="M660 285 Q580 346 480 350" stroke-width="3.0"/>
+<circle r="4.5" fill="#fff"><animateMotion dur="3.6s" begin="0.0s" repeatCount="indefinite"><mpath href="#r0"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.1s" begin="0.3s" repeatCount="indefinite"><mpath href="#r1"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.6s" begin="0.7s" repeatCount="indefinite"><mpath href="#r2"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.1s" begin="1.0s" repeatCount="indefinite"><mpath href="#r3"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.6s" begin="1.4s" repeatCount="indefinite"><mpath href="#r4"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite"><mpath href="#r5"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.1s" begin="2.1s" repeatCount="indefinite"><mpath href="#r6"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.6s" begin="2.4s" repeatCount="indefinite"><mpath href="#r7"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.1s" begin="2.8s" repeatCount="indefinite"><mpath href="#r8"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.6s" begin="3.1s" repeatCount="indefinite"><mpath href="#r9"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="3.6s" begin="3.5s" repeatCount="indefinite"><mpath href="#r10"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.1s" begin="3.8s" repeatCount="indefinite"><mpath href="#r11"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="4.6s" begin="4.2s" repeatCount="indefinite"><mpath href="#r12"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.1s" begin="4.5s" repeatCount="indefinite"><mpath href="#r13"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="5.6s" begin="4.9s" repeatCount="indefinite"><mpath href="#r14"/></animateMotion></circle>
+<circle r="4.5" fill="#fff"><animateMotion dur="3.6s" begin="5.2s" repeatCount="indefinite"><mpath href="#r15"/></animateMotion></circle>
+<circle cx="900" cy="350" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="830" cy="420" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="590" cy="215" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="705" cy="345" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="800" cy="110" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="110" cy="410" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="640" cy="150" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="480" cy="205" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="500" cy="95" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="720" cy="190" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="300" cy="500" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="800" cy="510" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="420" cy="450" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="240" cy="330" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="555" cy="285" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<circle cx="660" cy="285" r="6" fill="#080d1a" stroke="#8fb1f0" stroke-width="2.5"/>
+<text x="900" y="323" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Ambala Cantt</text><text x="900" y="337" text-anchor="middle" fill="#98a2b3" font-size="11">8 routes</text>
+<text x="843" y="419" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">Ambala City</text><text x="843" y="433" text-anchor="start" fill="#98a2b3" font-size="11">12 routes</text>
+<text x="603" y="214" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">Chandigarh</text><text x="603" y="228" text-anchor="start" fill="#98a2b3" font-size="11">15 routes</text>
+<text x="705" y="368" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Derabassi / Naraingarh</text><text x="705" y="382" text-anchor="middle" fill="#98a2b3" font-size="11">3 routes</text>
+<text x="800" y="83" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Kalka / Pinjore</text><text x="800" y="97" text-anchor="middle" fill="#98a2b3" font-size="11">4 routes</text>
+<text x="110" y="433" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Khanna</text><text x="110" y="447" text-anchor="middle" fill="#98a2b3" font-size="11">4 routes</text>
+<text x="653" y="149" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">Mani Majra</text><text x="653" y="163" text-anchor="start" fill="#98a2b3" font-size="11">2 routes</text>
+<text x="467" y="204" text-anchor="end" fill="#eef1f6" font-size="14" font-weight="bold">Mohali / Kharar</text><text x="467" y="218" text-anchor="end" fill="#98a2b3" font-size="11">14 routes</text>
+<text x="513" y="94" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">New Chandigarh</text><text x="513" y="108" text-anchor="start" fill="#98a2b3" font-size="11">1 route</text>
+<text x="733" y="189" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">Panchkula</text><text x="733" y="203" text-anchor="start" fill="#98a2b3" font-size="11">14 routes</text>
+<text x="300" y="523" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Patiala</text><text x="300" y="537" text-anchor="middle" fill="#98a2b3" font-size="11">17 routes</text>
+<text x="800" y="533" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Pipli / Shahbad / Saha</text><text x="800" y="547" text-anchor="middle" fill="#98a2b3" font-size="11">3 routes</text>
+<text x="420" y="473" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Rajpura</text><text x="420" y="487" text-anchor="middle" fill="#98a2b3" font-size="11">1 route</text>
+<text x="240" y="303" text-anchor="middle" fill="#eef1f6" font-size="14" font-weight="bold">Sirhind / Bassi Pathana</text><text x="240" y="317" text-anchor="middle" fill="#98a2b3" font-size="11">2 routes</text>
+<text x="542" y="284" text-anchor="end" fill="#eef1f6" font-size="14" font-weight="bold">Zirakpur</text><text x="542" y="298" text-anchor="end" fill="#98a2b3" font-size="11">3 routes</text>
+<text x="673" y="284" text-anchor="start" fill="#eef1f6" font-size="14" font-weight="bold">Zirakpur / Behlana</text><text x="673" y="298" text-anchor="start" fill="#98a2b3" font-size="11">5 routes</text>
+<circle cx="480" cy="350" r="14" fill="none" stroke="#3d7bf5" stroke-width="2"><animate attributeName="r" values="14;52" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="480" cy="350" r="14" fill="none" stroke="#3d7bf5" stroke-width="2"><animate attributeName="r" values="14;52" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="480" cy="350" r="15" fill="#3d7bf5" stroke="#fff" stroke-width="3"/>
+<circle cx="480" cy="350" r="5" fill="#fff"/>
+<rect x="400" y="372" width="160" height="26" rx="13" fill="#3d7bf5"/>
+<text x="480" y="390" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Chitkara University</text>
+<text x="40" y="590" fill="#98a2b3" font-size="12">Thicker line = more routes. Positions are schematic, not to scale.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NTgwNjVlNi1iMjk4LTRiODktYjhiMC04N2E1NGZhNzgxYmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAu4wxh1A6noH0oRnxeUDkkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiM2E2ZGNmNC1mZjAzLTQxYjAtOWQ3NS0yNGYzMjE1NjU1NmNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDUOJNLtjaE8jMkT81DEmhAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoe5UA00USnnzWjnfLZpqr90Ei/uyfFMhJGw/dmY1/LmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAmOXEXhBo35KbIFlHjeMHsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJaIBPnQccqAzlm1E7BXzlU8AmOhyZsNsn3SU802di6AZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS48Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ1ODA2NWU2LWIyOTgtNGI4OS1iOGIwLTg3YTU0ZmE3ODFiZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ1YzBlZmU1LWJmMzUtNDRiZC04ZmMwLWYzNjBkNmU5ZTE5MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCh7lQDTRRKefNaOd8tmmqv3QSL+7J8UyEkbD92ZjX8uaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJ4QMx+P7JsRfUwDXO148TqcL55tlG0iDr1Im/rQEBYeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRH8SUtr2yoR+NvNV0dSinS2NqsdNadcIwIU0ia9UN1Z0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAnvmDQg5OtMrKRnHL4YoXgRaDtKqMJ25LyVVyG0au/Jd0Kq1nDOPs18WiQFztx5v7L6UD/puWbiRZad1CPdr+k=</c2pa:manifest></metadata></svg>
